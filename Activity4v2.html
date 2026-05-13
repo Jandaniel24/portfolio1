@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Professional Form</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        body{
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+
+        .form-box{
+            background: white;
+            width: 350px;
+            margin: 40px auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        h2{
+            text-align: center;
+        }
+
+        input, select{
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+        }
+
+        .gender input,
+        .hobbies input{
+            width: auto;
+        }
+
+        button{
+            padding: 10px;
+            width: 48%;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="form-box">
+
+        <h2>Student Form</h2>
+
+        <form>
+
+            First Name:
+            <input type="text">
+
+            Last Name:
+            <input type="text">
+
+            Age:
+            <input type="number">
+
+            <div class="gender">
+                Gender:<br>
+
+                <input type="radio" name="gender"> Male<br>
+                <input type="radio" name="gender"> Female<br>
+                <input type="radio" name="gender"> Other
+            </div>
+
+            <br>
+
+            <div class="hobbies">
+                Hobbies:<br>
+
+                <input type="checkbox"> Reading<br>
+                <input type="checkbox"> Gaming<br>
+                <input type="checkbox"> Sleeping<br>
+                <input type="checkbox"> Walking
+            </div>
+
+            <br>
+
+            Year Level:
+            <select>
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+            </select>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Clear</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
